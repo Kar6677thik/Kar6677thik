@@ -1,6 +1,6 @@
-<h1 align="center">Karthik Reddy Surkanti</h1>
-
-<h3 align="center">AI/ML Engineer | Backend Systems | Privacy-Preserving Computation</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0EA5E9,50:6366F1,100:14B8A6&text=Karthik%20Reddy%20Surkanti&fontAlign=50&fontAlignY=35&fontColor=ffffff&fontSize=42&desc=AI%2FML%20%7C%20Backend%20Systems%20%7C%20Privacy-Preserving%20Computation&descAlign=50&descAlignY=58&descSize=16" alt="Karthik Reddy Surkanti" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/karthik-surkanti-025704291/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Karthik%20Reddy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Building AI systems that ship, backend workflows that hold up, and privacy-aware ML that people can trust.</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=700&color=2563EB&center=true&vCenter=true&width=850&lines=Building+AI+systems+that+ship.;Backend+engineering+with+real-time+and+cloud-native+workflows.;Privacy-preserving+ML%2C+multi-agent+systems%2C+and+trustworthy+automation." alt="Building AI systems that ship." />
 </p>
 
 ## Hi, I am Karthik
@@ -26,6 +26,10 @@ I am a Computer Science undergraduate specializing in AI & ML at the Institute o
 </table>
 
 ## Tech I Work With
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,fastapi,flask,django,react,vite,postgres,sqlite,docker,aws,linux,git,githubactions&perline=8" alt="Tech stack logos" />
+</p>
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54">
