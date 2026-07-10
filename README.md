@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0EA5E9,50:6366F1,100:14B8A6&text=Karthik%20Reddy%20Surkanti&fontAlign=50&fontAlignY=35&fontColor=ffffff&fontSize=42&desc=AI%2FML%20%7C%20Backend%20Systems%20%7C%20Privacy-Preserving%20Computation&descAlign=50&descAlignY=58&descSize=16" alt="Karthik Reddy Surkanti - AI/ML, backend systems, and privacy-preserving computation" />
-</p>
+<h1 align="center">Karthik Reddy Surkanti</h1>
+
+<h3 align="center">AI/ML Engineer | Backend Systems | Privacy-Preserving Computation</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/karthik-surkanti-025704291/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Karthik%20Reddy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=700&color=2563EB&center=true&vCenter=true&width=850&lines=Building+AI+systems+that+ship.;Backend+engineering+with+real-time+and+cloud-native+workflows.;Privacy-preserving+ML%2C+multi-agent+systems%2C+and+trustworthy+automation." alt="Typing animation describing Karthik's engineering focus" />
+  <b>Building AI systems that ship, backend workflows that hold up, and privacy-aware ML that people can trust.</b>
 </p>
 
 ## Hi, I am Karthik
@@ -28,16 +28,20 @@ I am a Computer Science undergraduate specializing in AI & ML at the Institute o
 ## Tech I Work With
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,fastapi,flask,django,react,vite,postgres,sqlite,docker,aws,linux,git,githubactions&perline=8" alt="Python, C++, Java, FastAPI, Flask, Django, React, Vite, PostgreSQL, SQLite, Docker, AWS, Linux, Git, and GitHub Actions logos" />
-</p>
-
-<p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54">
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
+  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="AWS" src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
   <img alt="TenSEAL" src="https://img.shields.io/badge/TenSEAL-Privacy%20ML-7C3AED?style=flat-square">
 </p>
@@ -77,12 +81,8 @@ I am a Computer Science undergraduate specializing in AI & ML at the Institute o
 </table>
 
 <p align="center">
-  <a href="https://github.com/Kar6677thik/Cloud-Privacy-Multi-Agent">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Kar6677thik&repo=Cloud-Privacy-Multi-Agent&theme=transparent&hide_border=true&title_color=2563EB&text_color=334155&icon_color=14B8A6" alt="Pinned repository card for Cloud-Privacy-Multi-Agent" />
-  </a>
-  <a href="https://github.com/Kar6677thik/Veritas">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Kar6677thik&repo=Veritas&theme=transparent&hide_border=true&title_color=2563EB&text_color=334155&icon_color=14B8A6" alt="Pinned repository card for Veritas" />
-  </a>
+  <a href="https://github.com/Kar6677thik/Cloud-Privacy-Multi-Agent"><img alt="Open Cloud-Privacy-Multi-Agent" src="https://img.shields.io/badge/Open-Cloud--Privacy--Multi--Agent-2563EB?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Kar6677thik/Veritas"><img alt="Open Veritas" src="https://img.shields.io/badge/Open-Veritas-14B8A6?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ## Recognition
@@ -99,12 +99,14 @@ I am a Computer Science undergraduate specializing in AI & ML at the Institute o
   <img alt="NVIDIA LLM Prompt Engineering" src="https://img.shields.io/badge/NVIDIA-LLM%20Prompt%20Engineering-76B900?style=flat-square&logo=nvidia&logoColor=white">
 </p>
 
-## GitHub Snapshot
+## Engineering Focus
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Kar6677thik&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&title_color=2563EB&text_color=334155&icon_color=14B8A6" alt="Karthik's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kar6677thik&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=334155" alt="Karthik's most used GitHub languages" />
-</p>
+| Track | What I care about |
+| --- | --- |
+| **Applied AI** | ML pipelines, explainability, reliable model-backed workflows |
+| **Backend systems** | Fast APIs, real-time features, auth, persistence, and deployment |
+| **Privacy-preserving ML** | Encrypted analytics, trustworthy computation, secure data handling |
+| **Agentic tools** | Multi-agent workflows that inspect evidence, code, and experiment artifacts |
 
 ## What I Am Exploring Now
 
