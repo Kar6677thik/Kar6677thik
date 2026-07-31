@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0EA5E9,50:6366F1,100:14B8A6&text=Karthik%20Reddy%20Surkanti&fontAlign=50&fontAlignY=35&fontColor=ffffff&fontSize=42&desc=AI%2FML%20%7C%20Backend%20Systems%20%7C%20Privacy-Preserving%20Computation&descAlign=50&descAlignY=58&descSize=16" alt="Karthik Reddy Surkanti" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0EA5E9,50:6366F1,100:14B8A6&text=Karthik%20Reddy%20Surkanti&fontAlign=50&fontAlignY=35&fontColor=ffffff&fontSize=42&desc=ABB%20Intern%20%7C%20.NET%20%26%20Cloud-Native%20Engineering%20%7C%20Applied%20AI&descAlign=50&descAlignY=58&descSize=16" alt="Karthik Reddy Surkanti" />
 </p>
 
 <p align="center">
@@ -9,17 +9,19 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=700&color=2563EB&center=true&vCenter=true&width=850&lines=Building+AI+systems+that+ship.;Backend+engineering+with+real-time+and+cloud-native+workflows.;Privacy-preserving+ML%2C+multi-agent+systems%2C+and+trustworthy+automation." alt="Building AI systems that ship." />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=700&color=2563EB&center=true&vCenter=true&width=950&lines=Engineering+reliable+systems+from+API+to+cloud.;Building+with+C%23%2C+.NET%2C+ASP.NET+Core%2C+Angular%2C+and+Azure.;Exploring+distributed+systems%2C+Kubernetes%2C+and+system+design.;Applying+AI+where+it+makes+software+smarter+and+more+trustworthy." alt="Engineering reliable systems from API to cloud." />
 </p>
 
 ## Hi, I am Karthik
 
-I am a Computer Science undergraduate specializing in AI & ML at the Institute of Aeronautical Engineering, Hyderabad. I like building systems that move from idea to working product: APIs, ML pipelines, real-time dashboards, encrypted analytics, and agentic tools that make complex work easier to trust.
+I am currently an **intern at ABB** and a Computer Science undergraduate specializing in AI & ML at the Institute of Aeronautical Engineering, Hyderabad. I enjoy turning ambitious ideas into dependable products, from ASP.NET Core APIs and Angular experiences to ML pipelines, real-time dashboards, encrypted analytics, and cloud-native services.
+
+> My sweet spot is where **software engineering, distributed systems, and applied AI** meet: thoughtful architecture, clean interfaces, observable services, and technology that earns a user's trust.
 
 <table>
   <tr>
-    <td><b>1st place</b><br>ABB Accelerator Student Hackathon 2026</td>
-    <td><b>1,600+ teams</b><br>Competition scale at ABB hackathon</td>
+    <td><b>ABB Intern</b><br>Learning and building in an industrial engineering environment</td>
+    <td><b>1st / 1,600+ teams</b><br>ABB Accelerator Student Hackathon 2026</td>
     <td><b>Top 3%</b><br>Ranked 8 / 270, GPA 8.98 / 10</td>
     <td><b>99.78%</b><br>Encrypted clustering accuracy on 280,807 transactions</td>
   </tr>
@@ -28,10 +30,16 @@ I am a Computer Science undergraduate specializing in AI & ML at the Institute o
 ## Tech I Work With
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,fastapi,flask,django,react,vite,postgres,sqlite,docker,aws,linux,git,githubactions&perline=8" alt="Tech stack logos" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,azure,kubernetes,docker,python,fastapi,cpp,java,react,postgres,sqlite,aws,linux,git,githubactions&perline=9" alt="C#, .NET, Angular, Azure, Kubernetes, Docker, Python, FastAPI, C++, Java, React, PostgreSQL, SQLite, AWS, Linux, Git, and GitHub Actions" />
 </p>
 
+### Application Engineering
+
 <p align="center">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white">
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+  <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-0F0F11?style=flat-square&logo=angular&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54">
   <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
@@ -40,15 +48,24 @@ I am a Computer Science undergraduate specializing in AI & ML at the Institute o
   <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
+</p>
+
+### Cloud, Data & DevOps
+
+<p align="center">
+  <img alt="Microsoft Azure" src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white">
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="AWS" src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-  <img alt="TenSEAL" src="https://img.shields.io/badge/TenSEAL-Privacy%20ML-7C3AED?style=flat-square">
+  <img alt="System Design" src="https://img.shields.io/badge/System%20Design-Architecture%20%26%20Scalability-334155?style=flat-square">
 </p>
+
+### AI, ML & Intelligent Systems
 
 <p align="center">
   <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
@@ -57,6 +74,7 @@ I am a Computer Science undergraduate specializing in AI & ML at the Institute o
   <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
   <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white">
   <img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
+  <img alt="TenSEAL" src="https://img.shields.io/badge/TenSEAL-Privacy%20ML-7C3AED?style=flat-square">
 </p>
 
 ## Featured Builds
@@ -108,19 +126,23 @@ I am a Computer Science undergraduate specializing in AI & ML at the Institute o
 | Track | What I care about |
 | --- | --- |
 | **Applied AI** | ML pipelines, explainability, reliable model-backed workflows |
-| **Backend systems** | Fast APIs, real-time features, auth, persistence, and deployment |
+| **Full-stack .NET** | C#, ASP.NET Core APIs, Angular applications, auth, persistence, and testing |
+| **Cloud-native engineering** | Azure, containers, Kubernetes, CI/CD, observability, and resilient delivery |
+| **System design** | Scalable APIs, distributed systems, caching, messaging, data modeling, and trade-offs |
 | **Privacy-preserving ML** | Encrypted analytics, trustworthy computation, secure data handling |
 | **Agentic tools** | Multi-agent workflows that inspect evidence, code, and experiment artifacts |
 
 ## What I Am Exploring Now
 
-- Production-grade AI systems with clean APIs, streaming workflows, and reliable user experiences
+- Production-grade services with C#, .NET, ASP.NET Core, and Angular
+- Azure architecture, container orchestration with Kubernetes, and practical DevOps workflows
+- System design fundamentals for scalable, observable, and fault-tolerant distributed systems
 - Privacy-preserving computation, trustworthy ML, and encrypted data analytics
 - Multi-agent systems that can reason over evidence, code, and experiment artifacts
-- Stronger problem-solving through data structures, algorithms, and system design
+- Stronger problem-solving through data structures, algorithms, and architectural trade-offs
 
 <p align="center">
-  <b>Open to internships, hackathons, and serious build conversations.</b>
+  <b>Always interested in ambitious engineering, hackathons, and serious build conversations.</b>
   <br>
   <a href="https://www.linkedin.com/in/karthik-surkanti-025704291/">LinkedIn</a>
   &nbsp;|&nbsp;
