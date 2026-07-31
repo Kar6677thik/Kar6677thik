@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0EA5E9,50:6366F1,100:14B8A6&text=Karthik%20Reddy%20Surkanti&fontAlign=50&fontAlignY=35&fontColor=ffffff&fontSize=42&desc=ABB%20Intern%20%7C%20.NET%20%26%20Cloud-Native%20Engineering%20%7C%20Applied%20AI&descAlign=50&descAlignY=58&descSize=16" alt="Karthik Reddy Surkanti" />
+  <img src="./assets/profile-header.svg" width="100%" alt="Karthik Reddy Surkanti - Software Engineering Intern at ABB" />
 </p>
 
 <p align="center">
@@ -8,15 +8,15 @@
   <a href="https://github.com/Kar6677thik"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Kar6677thik-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=700&color=2563EB&center=true&vCenter=true&width=950&lines=Engineering+reliable+systems+from+API+to+cloud.;Building+with+C%23%2C+.NET%2C+ASP.NET+Core%2C+Angular%2C+and+Azure.;Exploring+distributed+systems%2C+Kubernetes%2C+and+system+design.;Applying+AI+where+it+makes+software+smarter+and+more+trustworthy." alt="Engineering reliable systems from API to cloud." />
-</p>
-
 ## Hi, I am Karthik
 
 I am currently an **intern at ABB** and a Computer Science undergraduate specializing in AI & ML at the Institute of Aeronautical Engineering, Hyderabad. I enjoy turning ambitious ideas into dependable products, from ASP.NET Core APIs and Angular experiences to ML pipelines, real-time dashboards, encrypted analytics, and cloud-native services.
 
 > My sweet spot is where **software engineering, distributed systems, and applied AI** meet: thoughtful architecture, clean interfaces, observable services, and technology that earns a user's trust.
+
+<p align="center">
+  <code>Angular</code> &rarr; <code>ASP.NET Core</code> &rarr; <code>PostgreSQL</code> &rarr; <code>Docker</code> &rarr; <code>Kubernetes</code> &rarr; <code>Azure</code>
+</p>
 
 <table>
   <tr>

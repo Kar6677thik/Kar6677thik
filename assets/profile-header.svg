@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Karthik Reddy Surkanti - Software Engineering Intern at ABB</title>
+  <desc id="description">A minimal editorial profile header for Karthik Reddy Surkanti.</desc>
+
+  <style>
+    .sans { font-family: Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+  </style>
+
+  <rect width="1200" height="320" fill="#f7f7f5" />
+  <rect x="0.5" y="0.5" width="1199" height="319" fill="none" stroke="#161616" />
+  <rect width="12" height="320" fill="#e30613" />
+
+  <g class="sans" fill="#161616">
+    <text x="54" y="50" font-size="13" font-weight="700" letter-spacing="2.2">SOFTWARE ENGINEERING / APPLIED AI</text>
+    <text x="1146" y="50" text-anchor="end" font-size="13" font-weight="700" letter-spacing="2.2">HYDERABAD, INDIA</text>
+  </g>
+
+  <line x1="54" y1="70" x2="1146" y2="70" stroke="#161616" />
+
+  <g fill="#161616">
+    <text x="50" y="166" class="serif" font-size="82">Karthik Reddy</text>
+    <text x="50" y="244" class="serif" font-size="82" font-style="italic">Surkanti</text>
+  </g>
+
+  <g class="sans">
+    <text x="820" y="124" fill="#e30613" font-size="14" font-weight="700" letter-spacing="2">CURRENTLY</text>
+    <text x="820" y="157" fill="#161616" font-size="24" font-weight="700">Engineering Intern at ABB</text>
+    <text x="820" y="193" fill="#5c5c5c" font-size="16">Building dependable software from</text>
+    <text x="820" y="217" fill="#5c5c5c" font-size="16">interface to infrastructure.</text>
+  </g>
+
+  <line x1="54" y1="270" x2="1146" y2="270" stroke="#b8b8b3" />
+
+  <g class="sans" fill="#161616" font-size="13" font-weight="700" letter-spacing="1.4">
+    <text x="54" y="299">C# / .NET</text>
+    <text x="232" y="299">ANGULAR</text>
+    <text x="389" y="299">AZURE</text>
+    <text x="520" y="299">KUBERNETES</text>
+    <text x="716" y="299">SYSTEM DESIGN</text>
+    <text x="1146" y="299" text-anchor="end" fill="#e30613">KAR6677THIK</text>
+  </g>
+</svg>
