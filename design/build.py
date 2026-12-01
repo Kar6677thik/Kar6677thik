@@ -145,12 +145,7 @@ def header(t: Theme) -> Svg:
     for i, (label, value, note) in enumerate(cols):
         x = i * 345
         s.text(x, 176, label, "mono", 13, t.faint, ls=1.6)
-        dx = 0
-        if i == 0:
-            s.css += "@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
-            s.parts.append(f'<circle cx="{x + 5}" cy="{203}" r="5" fill="{t.live}" style="animation:pulse 2.4s ease-in-out infinite"/>')
-            dx = 18
-        s.text(x + dx, 209, value, "semi", 19, t.ink)
+        s.text(x, 209, value, "semi", 19, t.ink)
         s.text(x, 232, note, "sans", 15, t.muted)
     return s
 
@@ -207,10 +202,8 @@ def project_row(p: Project, last: bool):
         h = max(82 + len(lines) * 26 + 40, 172)
         s = Svg(h + (1 if last else 0), f"{p.name}. {p.blurb} {p.figure} {p.caption}. {p.detail}. Stack: {p.stack}.")
         s.rule(0, t.rule)
-        s.text(0, 46, p.index, "mono", 14, t.accent, ls=1)
+        s.text(0, 46, p.index, "mono", 14, t.faint, ls=1)
         s.text(44, 48, p.name, "semi", 27, t.ink, ls=-0.2)
-        nx = 44 + FACES["semi"].width(p.name, 27) + 10
-        s.text(nx, 47, "↗", "sans", 18, t.faint)
         y = 82
         for line in lines:
             s.text(44, y, line, "sans", 17, t.muted)
