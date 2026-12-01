@@ -1,111 +1,94 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Karthik Reddy Surkanti - Software Engineering Intern at ABB" />
+  <img src="./assets/profile-header.svg" width="100%" alt="Karthik Reddy Surkanti - Backend, Platform and AI Infrastructure Engineer, open to SDE roles in 2027" />
 </p>
 
 <p align="center">
+  <a href="https://karthiksurkanti.in"><img alt="Website" src="https://img.shields.io/badge/Website-karthiksurkanti.in-161616?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/karthik-surkanti-025704291/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Karthik%20Reddy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:surkantikarthik77@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-surkantikarthik77-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/Kar6677thik"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Kar6677thik-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ## Hi, I am Karthik
 
-I am currently an **intern at ABB** and a Computer Science undergraduate specializing in AI & ML at the Institute of Aeronautical Engineering, Hyderabad. I enjoy turning ambitious ideas into dependable products, from ASP.NET Core APIs and Angular experiences to ML pipelines, real-time dashboards, encrypted analytics, and cloud-native services.
+I am a final-year Computer Science (AI & ML) student at the Institute of Aeronautical Engineering, Hyderabad, graduating in April 2027. Most recently I was an **AI Developer Intern at ABB's AI Centre** (July to October 2026), where I shipped C#/.NET and Angular features for an industrial alarm-intelligence platform running on Kubernetes in Azure.
 
-> My sweet spot is where **software engineering, distributed systems, and applied AI** meet: thoughtful architecture, clean interfaces, observable services, and technology that earns a user's trust.
+I build backend and platform systems, then measure them. That means reproducing a real failure, fixing it, and reporting the numbers with the setup that produced them. I run my own k3s home server with a small platform on top of it, and that is where most of my projects live.
 
-<p align="center">
-  <code>Angular</code> &rarr; <code>ASP.NET Core</code> &rarr; <code>PostgreSQL</code> &rarr; <code>Docker</code> &rarr; <code>Kubernetes</code> &rarr; <code>Azure</code>
-</p>
+> **Looking for:** backend, platform or AI-infrastructure SDE internships (from January 2027) and new-grad SDE roles (2027). Remote, Hyderabad or Bengaluru.
 
 <table>
   <tr>
-    <td><b>ABB Intern</b><br>Learning and building in an industrial engineering environment</td>
     <td><b>1st / 1,600+ teams</b><br>ABB Accelerator Student Hackathon 2026</td>
+    <td><b>ABB AI Centre</b><br>AI Developer Intern, Jul to Oct 2026</td>
+    <td><b>10+ live services</b><br>On a k3s platform I built and run</td>
     <td><b>Top 3%</b><br>Ranked 8 / 270, GPA 8.98 / 10</td>
-    <td><b>99.78%</b><br>Encrypted clustering accuracy on 280,807 transactions</td>
   </tr>
 </table>
-
-## Tech I Work With
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,azure,kubernetes,docker,python,fastapi,cpp,java,react,postgres,sqlite,aws,linux,git,githubactions&perline=9" alt="C#, .NET, Angular, Azure, Kubernetes, Docker, Python, FastAPI, C++, Java, React, PostgreSQL, SQLite, AWS, Linux, Git, and GitHub Actions" />
-</p>
-
-### Application Engineering
-
-<p align="center">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white">
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-0F0F11?style=flat-square&logo=angular&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54">
-  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
-  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
-</p>
-
-### Cloud, Data & DevOps
-
-<p align="center">
-  <img alt="Microsoft Azure" src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white">
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-  <img alt="System Design" src="https://img.shields.io/badge/System%20Design-Architecture%20%26%20Scalability-334155?style=flat-square">
-</p>
-
-### AI, ML & Intelligent Systems
-
-<p align="center">
-  <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
-  <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
-  <img alt="TenSEAL" src="https://img.shields.io/badge/TenSEAL-Privacy%20ML-7C3AED?style=flat-square">
-</p>
 
 ## Featured Builds
 
 <table>
   <tr>
-    <td width="33%">
-      <h3>ConfidenceOS</h3>
-      <p>Trust-aware industrial decision support with explainable sensor confidence scores, live monitoring, incident workflows, and failure simulation.</p>
-      <p><b>Result:</b> Winner, ABB Accelerator Student Hackathon 2026</p>
-      <p><code>FastAPI</code> <code>React</code> <code>Zustand</code> <code>WebSockets</code> <code>SQLite</code></p>
+    <td width="50%" valign="top">
+      <h3>Orbit</h3>
+      <p>My self-hosted platform on k3s: a least-privilege Kubernetes console, an app catalog enforced by ValidatingAdmissionPolicy with digest-pinned releases, default-deny NetworkPolicies, monitoring and encrypted off-host backup. It includes an OAuth 2.1 server on OpenIddict (PKCE, custom RFC 8693 token exchange) and an MCP gateway that puts 110+ tools from 4 apps behind one sign-in.</p>
+      <p><b>Result:</b> on a 30-task eval, curated toolsets plus discovery matched full-catalog first-tool accuracy (29/30) using 39% of the context</p>
+      <p><code>.NET 10</code> <code>OpenIddict</code> <code>TypeScript</code> <code>k3s</code> <code>MCP</code></p>
     </td>
-    <td width="33%">
-      <h3><a href="https://github.com/Kar6677thik/Cloud-Privacy-Multi-Agent">Encrypted Transaction Analytics</a></h3>
-      <p>Privacy-preserving analytics over 280,807 transactions using CKKS homomorphic encryption and clustering without plaintext computation.</p>
-      <p><b>Result:</b> 99.78% clustering accuracy</p>
-      <p><code>Python</code> <code>TenSEAL</code> <code>PostgreSQL</code> <code>Streamlit</code></p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kar6677thik/ThreatLock">ThreatLock</a></h3>
+      <p>Automatic response to stolen sessions. Five detectors (Tor exits, impossible travel, scraping, session hijack, new-device export) and per-organisation versioned policies decide when to revoke an attacker's sessions. Crash-safe responder built on leased jobs.</p>
+      <p><b>Result:</b> revokes attacker sessions in p95 199 ms across 200 simulated attacks; VPN users wrongly signed out cut from 499/500 to 0 at 100% attack recall</p>
+      <p><code>.NET 10</code> <code>React</code> <code>PostgreSQL</code> <code>Redis Streams</code></p>
     </td>
-    <td width="33%">
-      <h3><a href="https://github.com/Kar6677thik/Veritas">Veritas</a></h3>
-      <p>A 7-agent research integrity platform that maps claims to evidence and checks statistics, source code, and experiment logs.</p>
-      <p><b>Result:</b> Runner-up, TechSprint 2026</p>
-      <p><code>FastAPI</code> <code>Python</code> <code>Gemini</code> <code>Multi-agent systems</code></p>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kar6677thik/CounterShift">CounterShift</a></h3>
+      <p>Time-windowed fraud counters ("more than 5 failed payments on this card in 10 minutes?") that migrate their own storage from PostgreSQL to Redis under live load, using dual writes, shadow reads and hashed split rollouts.</p>
+      <p><b>Result:</b> 371,832 requests at 600 req/s with 0 failed during the migration; atomic upserts kept 50,000/50,000 increments where read-modify-write lost 97.9%</p>
+      <p><code>ASP.NET Core</code> <code>PostgreSQL</code> <code>Redis</code> <code>OpenTelemetry</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kar6677thik/noisecut">NoiseCut</a></h3>
+      <p>Real-time business alerting for food-delivery order events, a learning-scale rebuild of the problem behind Swiggy's Klaxon. Event-time watermarks and atomic state-plus-offset checkpoints keep alerts correct through crashes and late events.</p>
+      <p><b>Result:</b> 21/21 incidents detected with 0 duplicate alerts across 20 forced crashes; an 8-restaurant alert storm collapsed from 1,164 notifications to 4</p>
+      <p><code>.NET 10</code> <code>Redpanda (Kafka)</code> <code>PostgreSQL</code> <code>k3s</code></p>
     </td>
   </tr>
 </table>
 
+### Building now
+
+- **[Cachet](https://github.com/Kar6677thik/cachet)**: a KV-cache-aware router for LLM inference replicas. It sends each request to the replica most likely to already hold its prompt prefix in cache, while keeping queues balanced across replicas of unequal speed. Inspired by Google's GKE Inference Gateway. Written in Python, running on my k3s server.
+- **Next:** a two-stage neural search stack, with embedding retrieval and hard-negative mining followed by a reranker serving engine that I optimise one technique at a time.
+
+### More on GitHub
+
+| Project | What it is |
+| --- | --- |
+| [Flux](https://github.com/Kar6677thik/Flux) | Multi-tenant API gateway and rate limiter on ASP.NET Core and YARP, with a token bucket shared across instances through one atomic Redis Lua script |
+| [faultline](https://github.com/Kar6677thik/faultline) | Adversarial testing platform that finds how backend services break under real-world failures |
+| [Kiln](https://github.com/Kar6677thik/Kiln) | A small gunicorn/Celery-style server: a master process supervising workers that pull jobs from a queue |
+| [Cartographer](https://github.com/Kar6677thik/Cartographer) | Static analysis for Python repositories: import cycles, startup cost, typing health, risky patterns, CI supply-chain exposure |
+| [Slate](https://github.com/Kar6677thik/slate.lib), [Sprawl](https://github.com/Kar6677thik/Sprawl), [Socrates](https://github.com/Kar6677thik/socrates), [Hey Ann](https://github.com/Kar6677thik/Hey_Ann) | The apps that run on Orbit: a Markdown library, infinite canvases, a spaced-repetition quiz platform and a Kanban board, each with an MCP server |
+| [ConfidenceOS](https://github.com/Kar6677thik/ConfidenceOS) | Trust-aware industrial HMI with explainable sensor-confidence scores. Winner of the ABB Accelerator Student Hackathon 2026 (team of 3) |
+| [Veritas](https://github.com/Kar6677thik/Veritas) | Multi-agent pipeline that audits research papers for reproducibility and statistical validity. Runner-up, TechSprint 2026 |
+| [DELPHI](https://github.com/Kar6677thik/DELPHI) | Proof of concept for behavioural fraud intelligence that ranks fraud hypotheses from session evidence |
+
+## Tech I Work With
+
 <p align="center">
-  <a href="https://github.com/Kar6677thik/Cloud-Privacy-Multi-Agent"><img alt="Open Cloud-Privacy-Multi-Agent" src="https://img.shields.io/badge/Open-Cloud--Privacy--Multi--Agent-2563EB?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/Kar6677thik/Veritas"><img alt="Open Veritas" src="https://img.shields.io/badge/Open-Veritas-14B8A6?style=for-the-badge&logo=github&logoColor=white"></a>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,ts,cpp,angular,react,fastapi,postgres,redis,kafka,docker,kubernetes,azure,aws,prometheus,grafana,githubactions,linux,git&perline=10" alt="C#, .NET, Python, TypeScript, C++, Angular, React, FastAPI, PostgreSQL, Redis, Kafka, Docker, Kubernetes, Azure, AWS, Prometheus, Grafana, GitHub Actions, Linux and Git" />
 </p>
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | C#, Python, TypeScript, SQL, C++, Java |
+| **Backend & data** | ASP.NET Core, YARP, FastAPI, PostgreSQL, Redis (Streams, Lua), Kafka / Redpanda, OAuth 2.1 / OIDC |
+| **Platform & DevOps** | Kubernetes, k3s, Docker, Azure, GitHub Actions, OpenTelemetry, Prometheus, Grafana, k6, Tailscale |
+| **AI & agents** | Model Context Protocol (servers and gateway), LLM tool use, LLM serving, Google ADK, scikit-learn, XGBoost |
+| **Frontend** | Angular, React, Playwright |
 
 ## Recognition
 
@@ -121,32 +104,18 @@ I am currently an **intern at ABB** and a Computer Science undergraduate special
   <img alt="NVIDIA LLM Prompt Engineering" src="https://img.shields.io/badge/NVIDIA-LLM%20Prompt%20Engineering-76B900?style=flat-square&logo=nvidia&logoColor=white">
 </p>
 
-## Engineering Focus
+## How I Work
 
-| Track | What I care about |
-| --- | --- |
-| **Applied AI** | ML pipelines, explainability, reliable model-backed workflows |
-| **Full-stack .NET** | C#, ASP.NET Core APIs, Angular applications, auth, persistence, and testing |
-| **Cloud-native engineering** | Azure, containers, Kubernetes, CI/CD, observability, and resilient delivery |
-| **System design** | Scalable APIs, distributed systems, caching, messaging, data modeling, and trade-offs |
-| **Privacy-preserving ML** | Encrypted analytics, trustworthy computation, secure data handling |
-| **Agentic tools** | Multi-agent workflows that inspect evidence, code, and experiment artifacts |
-
-## What I Am Exploring Now
-
-- Production-grade services with C#, .NET, ASP.NET Core, and Angular
-- Azure architecture, container orchestration with Kubernetes, and practical DevOps workflows
-- System design fundamentals for scalable, observable, and fault-tolerant distributed systems
-- Privacy-preserving computation, trustworthy ML, and encrypted data analytics
-- Multi-agent systems that can reason over evidence, code, and experiment artifacts
-- Stronger problem-solving through data structures, algorithms, and architectural trade-offs
+- **Reproduce, then fix.** Each project starts from a real failure mode (lost writes, deadlocks, alert storms, revocation lag) and shows it happening before the fix.
+- **Numbers with context.** Every result names its baseline, its load and the hardware it ran on. Local benchmarks are labelled as local benchmarks.
+- **Run what I build.** My services are deployed to my own k3s cluster with digest-pinned images, network policies, monitoring and backups.
 
 <p align="center">
-  <b>Always interested in ambitious engineering, hackathons, and serious build conversations.</b>
+  <b>Happy to talk about backend systems, platforms, LLM infrastructure or hackathons.</b>
   <br>
+  <a href="https://karthiksurkanti.in">Website</a>
+  &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/karthik-surkanti-025704291/">LinkedIn</a>
   &nbsp;|&nbsp;
   <a href="mailto:surkantikarthik77@gmail.com">Email</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/Kar6677thik">GitHub</a>
 </p>
