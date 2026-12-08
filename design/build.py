@@ -66,14 +66,12 @@ class Theme:
     muted: str
     faint: str
     rule: str
-    accent: str
-    live: str
 
 
 # GitHub Primer colours, so the artwork matches the page around it.
 THEMES = [
-    Theme("light", ink="#1f2328", muted="#59636e", faint="#818b98", rule="#d1d9e0", accent="#0969da", live="#1a7f37"),
-    Theme("dark", ink="#f0f6fc", muted="#9198a1", faint="#656c76", rule="#3d444d", accent="#4493f8", live="#3fb950"),
+    Theme("light", ink="#1f2328", muted="#59636e", faint="#818b98", rule="#d1d9e0"),
+    Theme("dark", ink="#f0f6fc", muted="#9198a1", faint="#656c76", rule="#3d444d"),
 ]
 
 
@@ -165,35 +163,32 @@ class Project:
 
 
 PROJECTS = [
-    Project("orbit", "01", "Orbit",
+    Project("cachet", "01", "Cachet",
+            "Load balancer for LLM inference. It estimates which replica holds each prompt's prefix in KV cache "
+            "and scores replicas on that, queue depth and free cache. At 3× overload, admission control rejected "
+            "36% with a 429 instead of 61% timing out, and served 2.5× as many.",
+            "Python · FastAPI · vLLM · Kubernetes",
+            "56–80%", "lower p95 time to first token than round-robin", "at 0.8–1.1× saturation; 27–29% vs. least-requests"),
+    Project("orbit", "02", "Orbit",
             "Self-hosted platform on k3s: a least-privilege Kubernetes console, an app catalog enforced by "
             "admission policy with digest-pinned releases, an OAuth 2.1 server on OpenIddict and an MCP gateway "
-            "federating 110+ tools behind one sign-in.",
-            ".NET 10 · OpenIddict · TypeScript · k3s · Tailscale",
-            "10+", "live services on a platform I run", "29/30 first-tool accuracy at 39% of the context"),
-    Project("threatlock", "02", "ThreatLock",
+            "federating 110+ tools from 4 apps behind one sign-in.",
+            ".NET 10 · OpenIddict · TypeScript · k3s",
+            "10+", "services on a single-node platform I built", "29/30 first-tool accuracy at 39% of the tokens"),
+    Project("threatlock", "03", "ThreatLock",
             "Account-takeover detection and automatic response. Five detectors and per-organisation versioned "
             "policies decide when to revoke an attacker's sessions; the responder is crash-safe through leased jobs.",
             ".NET 10 · React · PostgreSQL · Redis Streams",
             "199 ms", "p95 to revoke attacker sessions", "VPN users wrongly signed out: 499/500 → 0"),
-    Project("countershift", "03", "CounterShift",
-            "Time-windowed fraud counters that migrate their own storage from PostgreSQL to Redis under live load, "
+    Project("countershift", "04", "CounterShift",
+            "Time-windowed fraud counters that migrate their own storage from PostgreSQL to Redis under load, "
             "using dual writes, shadow reads and hashed split rollouts.",
             "ASP.NET Core · PostgreSQL · Redis · OpenTelemetry",
             "0 failed", "of 371,832 requests during the migration", "Increments kept under contention: 50,000/50,000"),
-    Project("noisecut", "04", "NoiseCut",
-            "Real-time alerting for food-delivery order events. Event-time watermarks and atomic state-plus-offset "
-            "checkpoints keep alerts correct through crashes and late events.",
-            ".NET 10 · Redpanda (Kafka) · PostgreSQL · k3s",
-            "1,164 → 4", "notifications in an 8-restaurant alert storm", "21/21 incidents, 0 duplicates over 20 crashes"),
-    Project("cachet", "05", "Cachet",
-            "Routes each LLM request to the replica most likely to hold its prompt prefix in KV cache, while "
-            "balancing load across replicas of unequal speed. Inspired by Google's GKE Inference Gateway.",
-            "Python · asyncio · llama.cpp · Prometheus · k3s",
-            "Building", "milestone 0 of 6, no results yet", "Prefix-aware routing with admission control"),
 ]
 
 LEFT_W = 560
+RIGHT_X = 640
 
 
 def project_row(p: Project, last: bool):
@@ -210,10 +205,12 @@ def project_row(p: Project, last: bool):
             y += 26
         s.text(44, y + 14, p.stack, "mono", 14, t.faint)
         fx = W
-        building = p.figure == "Building"
-        s.text(fx, 62, p.figure, "semi", 34 if building else 42, t.ink, anchor="end", ls=-0.8)
+        for text, face, size in ((p.figure, "semi", 42), (p.caption, "sans", 16), (p.detail, "sans", 15)):
+            if FACES[face].width(text, size) > W - RIGHT_X:
+                raise ValueError(f"{p.name}: {text!r} is wider than the right column")
+        s.text(fx, 62, p.figure, "semi", 42, t.ink, anchor="end", ls=-0.8)
         s.text(fx, 92, p.caption, "sans", 16, t.muted, anchor="end")
-        s.rule(112, t.rule, x0=640, x1=W)
+        s.rule(112, t.rule, x0=RIGHT_X, x1=W)
         s.text(fx, 138, p.detail, "sans", 15, t.muted, anchor="end")
         if last:
             s.rule(h, t.rule)
@@ -223,8 +220,8 @@ def project_row(p: Project, last: bool):
 
 def main() -> None:
     save("header", header)
-    for i, p in enumerate(PROJECTS):
-        save(f"project-{p.index}-{p.slug}", project_row(p, last=p.index in ("04", "05")))
+    for p in PROJECTS:
+        save(f"project-{p.index}-{p.slug}", project_row(p, last=p is PROJECTS[-1]))
 
 
 if __name__ == "__main__":
