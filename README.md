@@ -19,7 +19,7 @@ I build backend and platform systems and measure them: reproduce a real failure,
 | Project | What it is |
 | --- | --- |
 | [NoiseCut](https://github.com/Kar6677thik/noisecut) | Real-time alerting on a Kafka-compatible stream. An 8-restaurant alert storm went from 1,164 notifications to 4, and 20 forced crashes produced 0 duplicate alerts |
-| [Sift](https://github.com/Kar6677thik/sift) | Two-stage neural product search on Amazon's ESCI dataset (482k products), with paired significance tests. Truncating item text made the reranker 2.77× faster with no significant loss in NDCG@10 |
+| [Sift](https://github.com/Kar6677thik/sift) | Two-stage neural product search over 482k Amazon products (ESCI), with a paired significance test behind every quality claim. Serving optimisations gave the reranker 4.17× throughput with quality unchanged, and truncating item text made it 2.77× faster with no significant loss in NDCG@10 |
 | [Flux](https://github.com/Kar6677thik/Flux) | Multi-tenant API gateway and rate limiter on ASP.NET Core and YARP. One atomic Redis Lua script keeps three instances within 0.3% of each merchant's limit |
 | [faultline](https://github.com/Kar6677thik/faultline) | Tests whether backend business rules survive retries, network faults and restarts, checked against database state rather than HTTP status |
 | [Kiln](https://github.com/Kar6677thik/Kiln) | A small gunicorn/Celery-style pre-fork job server, built to reproduce and measure Python runtime incidents |
